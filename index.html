@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hing Hang – Digital Marketing Portfolio</title>
+<meta name="description" content="Hing Hang – digital marketing and social media management. Facebook ads, Canva posters, CapCut videos and customer support for CT Services, Cambodia.">
+<meta name="theme-color" content="#0e7c7b">
+<meta property="og:title" content="Hing Hang – Digital Marketing Portfolio">
+<meta property="og:description" content="Digital marketing and social media management in Cambodia.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e7c7b'/%3E%3Ctext x='32' y='42' font-size='28' font-family='Arial' font-weight='800' text-anchor='middle' fill='%23fff'%3EHH%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+<style>
+/* ---------- Tokens ---------- */
+:root{
+  --bg:#f6f7f9; --card:#fff; --ink:#14213d; --mute:#586277; --line:#dde1e8;
+  --accent:#0e7c7b; --hi:#f2b134; --hi-ink:#14213d;
+  --radius:12px;
+  --gutter:clamp(16px,4vw,32px);
+  color-scheme:light dark;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0f1626; --card:#18223a; --ink:#eef1f7; --mute:#a4adc2; --line:#2a3654; --accent:#4fd1c5}
+}
+
+/* ---------- Base ---------- */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:16px}
+body{
+  margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  line-height:1.65;font-size:1rem;
+  padding:env(safe-area-inset-top,0) env(safe-area-inset-right,0) env(safe-area-inset-bottom,0) env(safe-area-inset-left,0);
+  overflow-wrap:break-word;
+}
+img,video{max-width:100%;height:auto;display:block}
+a{color:var(--accent)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+h1,h2,h3{line-height:1.15;margin:0}
+p{margin:0 0 1em}
+ul{padding-left:20px;margin:0}
+li{margin-bottom:8px}
+
+main{width:100%;max-width:1080px;margin:0 auto;padding:0 var(--gutter) 64px}
+section{padding:clamp(32px,6vw,56px) 0;border-bottom:1px solid var(--line)}
+h2{font-size:clamp(1.4rem,3.2vw,1.9rem);margin-bottom:20px;letter-spacing:-.01em}
+h3{font-size:1.1rem}
+
+/* ---------- Hero ---------- */
+.hero{padding:clamp(36px,8vw,80px) 0 clamp(28px,5vw,48px);border-bottom:1px solid var(--line)}
+.hero-layout{display:flex;align-items:center;gap:clamp(20px,5vw,56px)}
+.profile{
+  flex:0 0 auto;width:clamp(130px,22vw,240px);aspect-ratio:1;border-radius:50%;
+  object-fit:cover;border:4px solid var(--accent);background:var(--card);
+}
+.hero-text{flex:1;min-width:0}
+h1{font-size:clamp(2.4rem,8vw,4.6rem);line-height:1.02;font-weight:800;letter-spacing:-.02em;margin-bottom:12px}
+.role{font-size:clamp(1rem,2.4vw,1.25rem);color:var(--accent);font-weight:700;margin:0 0 22px}
+.actions{display:flex;flex-wrap:wrap;gap:10px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;min-height:46px;
+  background:var(--hi);color:var(--hi-ink);font-weight:700;padding:11px 22px;
+  border-radius:8px;text-decoration:none;border:2px solid var(--hi);
+}
+.btn.alt{background:transparent;border-color:var(--line);color:var(--ink)}
+.btn:hover{filter:brightness(1.05)}
+.btn.alt:hover{border-color:var(--accent)}
+
+/* ---------- Text blocks ---------- */
+#about p,#company>p,#strategy>p{max-width:68ch;color:var(--mute)}
+.two{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));margin-top:20px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.box h3{margin-bottom:8px;color:var(--accent)}
+.box p{margin:0;color:var(--mute)}
+
+.job{border-left:4px solid var(--accent);padding-left:clamp(14px,3vw,22px)}
+.job .meta{color:var(--mute);margin:2px 0 14px;font-size:.95rem}
+.job ul{max-width:75ch}
+
+ol.steps{padding-left:22px;max-width:75ch}
+ol.steps li{margin-bottom:12px}
+
+/* ---------- Timeline ---------- */
+.tl{list-style:none;padding:0;margin:0;border-left:3px solid var(--accent);max-width:75ch}
+.tl li{padding:0 0 20px 22px;margin:0;position:relative}
+.tl li:last-child{padding-bottom:0}
+.tl li::before{content:"";position:absolute;left:-10px;top:6px;width:17px;height:17px;border-radius:50%;background:var(--hi);border:3px solid var(--bg)}
+.tl b{display:block}
+.tl span{color:var(--mute)}
+
+/* ---------- Stats + table ---------- */
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+.stat b{display:block;font-size:clamp(1.7rem,4vw,2.2rem);line-height:1.1;color:var(--accent);margin-bottom:4px}
+.stat span{color:var(--mute);font-size:.92rem;display:block}
+.note{background:var(--card);border:1px dashed var(--hi);border-radius:8px;padding:12px 16px;font-size:.9rem;color:var(--mute);margin:16px 0 0}
+.sub{margin:32px 0 0}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-top:14px;border:1px solid var(--line);border-radius:var(--radius);background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:.93rem}
+th,td{text-align:left;padding:12px 16px;border-bottom:1px solid var(--line)}
+tbody tr:last-child td{border-bottom:0}
+th{color:var(--mute);font-weight:700;white-space:nowrap}
+
+/* ---------- Work samples ---------- */
+.work-grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;min-width:0}
+.tile .media{aspect-ratio:4/5;background:#101828;display:flex;align-items:center;justify-content:center}
+.tile .media img,.tile .media video{width:100%;height:100%;object-fit:contain}
+.tile .cap{padding:14px 16px 16px}
+.tile .cap b{display:block;margin-bottom:2px}
+.tile .cap p{margin:0;font-size:.92rem;color:var(--mute)}
+
+/* ---------- Tools ---------- */
+.tool-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:14px}
+.tool-card{
+  min-height:148px;padding:18px 12px;border:1px solid var(--line);border-radius:14px;background:var(--card);
+  display:flex;align-items:center;justify-content:center;flex-direction:column;gap:8px;text-align:center;
+}
+.tool-card img{width:42px;height:42px;object-fit:contain}
+.tool-card b{font-size:1rem}
+.tool-card small{font-size:.82rem;color:var(--mute);line-height:1.35}
+.tool-emoji{height:42px;font-size:38px;line-height:42px}
+@media (prefers-color-scheme:dark){.tool-card img.mono{filter:invert(1)}}
+
+/* ---------- Education + certificates ---------- */
+.cert-grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));margin-top:20px}
+.cert{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px;text-align:center;color:var(--mute);display:flex;flex-direction:column;gap:4px}
+.cert a.img-link{display:block;margin-bottom:10px;border-radius:8px;overflow:hidden;background:#fff}
+.cert img{width:100%;max-height:320px;object-fit:contain;margin:0 auto}
+.cert b{color:var(--ink)}
+.cert small{display:block}
+
+/* ---------- Contact ---------- */
+.contact-list{list-style:none;padding:0;display:grid;gap:10px}
+.contact-list li{margin:0}
+.contact-list strong{display:inline-block;min-width:130px}
+footer{padding-top:24px;color:var(--mute);font-size:.9rem}
+
+/* ---------- Breakpoints ---------- */
+/* Phones */
+@media (max-width:600px){
+  .hero-layout{flex-direction:column;text-align:center}
+  .actions{justify-content:center}
+  .actions .btn{flex:1 1 100%}
+  .contact-list strong{display:block;min-width:0}
+}
+/* Small phones: two columns of compact cards */
+@media (max-width:420px){
+  .tool-grid{grid-template-columns:repeat(2,1fr)}
+  .tool-card{min-height:132px;padding:14px 8px}
+  .grid{grid-template-columns:1fr 1fr}
+  .stat{padding:16px}
+  .stat:last-child:nth-child(odd){grid-column:1/-1}
+}
+/* Large screens */
+@media (min-width:1000px){
+  .work-grid{grid-template-columns:repeat(4,1fr)}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.actions{display:none}section{break-inside:avoid}}
+</style>
+</head>
+
+<body>
+<main id="top">
+
+<header class="hero">
+  <div class="hero-layout">
+    <img class="profile" src="assets/profile.jpg" width="240" height="240" alt="Portrait of Hing Hang" fetchpriority="high">
+    <div class="hero-text">
+      <h1>Hing Hang</h1>
+      <p class="role">Digital Marketing · Social Media Management</p>
+      <div class="actions">
+        <a class="btn" href="#contact">Contact me</a>
+        <a class="btn alt" href="#experience">See my experience</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <h2>About me</h2>
+  <p>I’m a graduate in General Management from BBU who moved into digital marketing and learned by doing. I like work where I can see results: more messages, more orders and happier customers. I’m looking for a digital marketing role where I can keep growing and bring real results to the team.</p>
+</section>
+
+<section id="company">
+  <h2>About CT Services</h2>
+  <p>CT Services sells digital products for work, study and daily life, such as computer software and AI tools, to customers in Cambodia. My job is to help people find the right product, understand it, and buy it with confidence, through our Facebook page and Telegram channel.</p>
+  <div class="two">
+    <div class="box"><h3>Vision</h3><p>To be a trusted place in Cambodia where anyone can find the right digital tool for their work and study.</p></div>
+    <div class="box"><h3>Mission</h3><p>Help customers choose the right software or AI tool, explain it in simple words, answer quickly, and support them after they buy.</p></div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Experience</h2>
+  <div class="job">
+    <h3>Digital Marketing &amp; Sales, CT Services</h3>
+    <p class="meta">October 2024 – Present · Banteay Meanchey, Cambodia</p>
+    <ul>
+      <li>Promote CT Services’ products and services on social media (Facebook, TikTok, Telegram).</li>
+      <li>Design posters in Canva and edit short videos in CapCut to explain products clearly and attract customers.</li>
+      <li>Answer customer questions by message and phone, and follow up until the order is done.</li>
+      <li>Close sales and keep records of leads, orders and customer feedback.</li>
+      <li>Manage the CT Services Facebook page (17,957 followers) and run low-cost Facebook ads that bring customers to message the business.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="strategy">
+  <h2>My strategy for promoting digital products</h2>
+  <p>Software and AI tools are hard to see and easy to doubt, so my strategy is to make them clear and make it easy to ask questions.</p>
+  <ol class="steps">
+    <li><b>Know the customer.</b> Most of my page audience is aged 18 to 34, so I write for students and young professionals.</li>
+    <li><b>Explain with posters.</b> I design Canva posters that show what the tool does, who it is for and the price.</li>
+    <li><b>Show with video.</b> I edit short CapCut videos that show the tool being used.</li>
+    <li><b>Aim ads at conversations.</b> I run low-cost Facebook ads to start message conversations, not only to collect likes.</li>
+    <li><b>Reply and follow up.</b> I answer on Messenger and Telegram, record every lead and follow up until the customer decides.</li>
+    <li><b>Check the numbers.</b> I review Meta Business Suite each week and repeat what works.</li>
+  </ol>
+</section>
+
+<section id="timeline">
+  <h2>Timeline</h2>
+  <ul class="tl">
+    <li><b>September 2026</b><span>Started at CT Services. Messaging contacts rose to a peak of about 85 in a day by late September.</span></li>
+    <li><b>October 2026</b><span>Steady period of about 20 to 35 contacts a day, a time to test new posts and ads.</span></li>
+    <li><b>November 2026</b><span>Contacts climbed again and reached a peak of about 110 in a day in late November.</span></li>
+    <li><b>December 2026</b><span>378 messaging contacts and 797 leads for the period so far, and still growing.</span></li>
+  </ul>
+</section>
+
+<section id="results">
+  <h2>Performance</h2>
+  <div class="grid">
+    <div class="stat"><b>378</b><span>Messaging contacts in 3 months (+73.5%)</span></div>
+    <div class="stat"><b>797</b><span>Leads collected (+155%)</span></div>
+    <div class="stat"><b>+124</b><span>New page follows (+62.1%)</span></div>
+    <div class="stat"><b>38,446</b><span>People reached with $122.69 in ads</span></div>
+    <div class="stat"><b>$0.18</b><span>Cost per message conversation, best ad</span></div>
+  </div>
+  <p class="note">Source: Meta Business Suite (page insights, Leads Center and ads reports). Page numbers cover September to early December 2026.</p>
+
+  <h3 class="sub">Ad results</h3>
+  <div class="tw" tabindex="0" role="region" aria-label="Ad results table, scrolls sideways on small screens">
+    <table>
+      <thead>
+        <tr><th scope="col">People reached</th><th scope="col">Message conversations</th><th scope="col">Spent</th><th scope="col">Cost per conversation</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>4,032</td><td>53</td><td>$9.63</td><td>$0.18</td></tr>
+        <tr><td>4,684</td><td>33</td><td>$9.49</td><td>$0.29</td></tr>
+        <tr><td>5,543</td><td>26</td><td>$7.97</td><td>$0.31</td></tr>
+        <tr><td>2,556</td><td>26</td><td>$9.93</td><td>$0.38</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">Four of my ad campaigns, from the Meta ads report. The first one had the lowest cost per conversation.</p>
+</section>
+
+<section id="samples">
+  <h2>Work samples</h2>
+  <div class="work-grid">
+    <figure class="tile" style="margin:0">
+      <div class="media"><img src="assets/poster-1.jpg" width="1096" height="1280" loading="lazy" alt="CT Services poster promoting Adobe Creative Cloud"></div>
+      <figcaption class="cap"><b>Poster Promotion</b><p>Popular Products</p></figcaption>
+    </figure>
+    <figure class="tile" style="margin:0">
+      <div class="media"><video controls playsinline preload="metadata" poster="assets/video-1-thumb.jpg" aria-label="Reel promoting CapCut Pro"><source src="assets/video-1.mp4" type="video/mp4"></video></div>
+      <figcaption class="cap"><b>Reels Promotion</b><p>Video promote license CapCut Pro Private</p></figcaption>
+    </figure>
+    <figure class="tile" style="margin:0">
+      <div class="media"><img src="assets/poster-2.jpg" width="1096" height="1280" loading="lazy" alt="CT Services poster promoting Microsoft Office"></div>
+      <figcaption class="cap"><b>Poster Promotion</b><p>Popular Products</p></figcaption>
+    </figure>
+    <figure class="tile" style="margin:0">
+      <div class="media"><video controls playsinline preload="metadata" poster="assets/video-2-thumb.jpg" aria-label="Tutorial video: how to accept Canva Pro"><source src="assets/video-2.mp4" type="video/mp4"></video></div>
+      <figcaption class="cap"><b>How to accept Canva</b><p>How to accept Canva PRO for Free</p></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="skills">
+  <h2>Tools &amp; Skills</h2>
+  <div class="tool-grid">
+    <div class="tool-card"><img class="mono" src="https://cdn.simpleicons.org/capcut/111111" width="42" height="42" alt="" loading="lazy"><b>CapCut</b><small>Video editing</small></div>
+    <div class="tool-card"><img src="https://cdn.simpleicons.org/canva/00C4CC" width="42" height="42" alt="" loading="lazy"><b>Canva</b><small>Poster &amp; graphic design</small></div>
+    <div class="tool-card"><img class="mono" src="https://cdn.simpleicons.org/notion/111111" width="42" height="42" alt="" loading="lazy"><b>Notion</b><small>Planning &amp; organization</small></div>
+    <div class="tool-card"><img src="https://cdn.simpleicons.org/adobelightroom/31A8FF" width="42" height="42" alt="" loading="lazy"><b>Lightroom</b><small>Photo editing</small></div>
+    <div class="tool-card"><div class="tool-emoji" aria-hidden="true">📷</div><b>Photography</b><small>Photo shooting &amp; composition</small></div>
+    <div class="tool-card"><img src="https://cdn.simpleicons.org/microsoft/5E5E5E" width="42" height="42" alt="" loading="lazy"><b>Microsoft</b><small>Office productivity tools</small></div>
+    <div class="tool-card"><img src="https://cdn.simpleicons.org/facebook/0866FF" width="42" height="42" alt="" loading="lazy"><b>Facebook</b><small>Social media marketing</small></div>
+    <div class="tool-card"><img src="https://cdn.simpleicons.org/telegram/26A5E4" width="42" height="42" alt="" loading="lazy"><b>Telegram</b><small>Communication &amp; customer support</small></div>
+    <div class="tool-card"><img class="mono" src="https://cdn.simpleicons.org/tiktok/111111" width="42" height="42" alt="" loading="lazy"><b>TikTok</b><small>Short-form video &amp; promotion</small></div>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <p><b>Bachelor’s degree in General Management</b><br>BBU · 2021 – 2025</p>
+</section>
+
+<section id="certificates">
+  <h2>Certificates</h2>
+  <div class="cert-grid">
+    <div class="cert">
+      <a class="img-link" href="assets/certificate-1.jpg" target="_blank" rel="noopener"><img src="assets/certificate-1.jpg" width="1100" height="1544" loading="lazy" alt="Bachelor’s degree certificate, General Management, BBU"></a>
+      <b>Bachelor’s Degree</b><small>General Management</small><small>BBU · 2025</small>
+    </div>
+    <div class="cert">
+      <a class="img-link" href="assets/certificate-2.jpg" target="_blank" rel="noopener"><img src="assets/certificate-2.jpg" width="1100" height="1559" loading="lazy" alt="E-commerce and social media course certificate"></a>
+      <b>E-Commerce &amp; Social Media</b><small>IE BUY MARKET TRADING PLC</small><small>2022</small>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <ul class="contact-list">
+    <li><strong>Phone / Telegram:</strong> <a href="tel:+85512360198">+855 12 360 198</a> / <a href="tel:+85567905030">067 905 030</a></li>
+    <li><strong>Email:</strong> <a href="mailto:mr.hinghang@gmail.com">mr.hinghang@gmail.com</a></li>
+    <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/mr.hinghang" target="_blank" rel="noopener">linkedin.com/in/mr.hinghang</a></li>
+  </ul>
+  <footer>References available on request.</footer>
+</section>
+
+</main>
+</body>
+</html>
